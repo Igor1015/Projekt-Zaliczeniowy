@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PS4SecondPlay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>PS4SecondPlay</h1>
+    <p>Sklep z używanymi grami na PlayStation 4</p>
+</header>
+
+<main>
+    <section class="products">
+        <h2>Nasze gry</h2>
+
+        <div class="product-list">
+            <div class="product">
+                <h3>Mortal Kombat 11 Ultimate</h3>
+                <p>Cena: 79 zł</p>
+                <button onclick="addToCart('Mortal Kombat 11 Ultimate', 79)">Dodaj do koszyka</button>
+            </div>
+
+            <div class="product">
+                <h3>Driveclub</h3>
+                <p>Cena: 49 zł</p>
+                <button onclick="addToCart('Driveclub', 49)">Dodaj do koszyka</button>
+            </div>
+
+            <div class="product">
+                <h3>LEGO Jurassic World</h3>
+                <p>Cena: 59 zł</p>
+                <button onclick="addToCart('LEGO Jurassic World', 59)">Dodaj do koszyka</button>
+            </div>
+
+            <div class="product">
+                <h3>Diablo III: Reaper of Souls</h3>
+                <p>Cena: 69 zł</p>
+                <button onclick="addToCart('Diablo III: Reaper of Souls', 69)">Dodaj do koszyka</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cart">
+        <h2>Koszyk</h2>
+        <ul id="cart-list"></ul>
+        <p><strong>Suma: <span id="total">0</span> zł</strong></p>
+        <button onclick="clearCart()">Wyczyść koszyk</button>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 PS4SecondPlay</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
